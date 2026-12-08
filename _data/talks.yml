@@ -20,6 +20,12 @@ invited:
     place: "Sheffield"
     forthcoming: true
 
+  - date: "02.2027"
+    title: "[Title TBC]"
+    event: "Topology Seminar"
+    place: "Aberdeen"
+    forthcoming: true
+
   - date: "11.2026"
     title: "Quantitative discrete homotopy theory via the MPSS"
     event: "Geometry and Topology Seminar"
