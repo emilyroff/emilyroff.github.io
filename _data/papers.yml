@@ -22,11 +22,11 @@ preprints:
     title: "Coalgebraic analysis of social systems."
     ref: "<a href='https://arxiv.org/abs/2602.23211'>arXiv:2602.23211</a>, 2026"
 
+publications:
   - authors: "Hepworth and Roff"
     title: "Bigraded path homology and the magnitude-path spectral sequence."
-    ref: "<a href='https://arxiv.org/abs/2404.06689'>arXiv:2404.06689</a>, 2024"
+    ref: "To appear in <b>Algebraic and Geometric Topology</b>. Also at <a href='https://arxiv.org/abs/2404.06689'>arXiv:2404.06689</a>."
 
-publications:
   - authors: "Katsumasa, Roff and Yoshinaga"
     title: "Is magnitude &lsquo;generically continuous&rsquo; for finite metric spaces?"
     ref: "To appear in <b>Discrete Analysis</b>. Also at <a href='https://arxiv.org/abs/2501.08745'>arXiv:2501.08745</a>."
