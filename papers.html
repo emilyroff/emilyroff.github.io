@@ -5,7 +5,8 @@ title: Papers
 <h4>Publications</h4>
 <table class="list papers stack">
   {% for p in site.data.papers.publications %}
-  <tr>
+  <tr id="{{ p.key }}">
+    <td class="c-key">[{{ p.key }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
   </tr>
   {% endfor %}
@@ -14,7 +15,8 @@ title: Papers
 <h4>Preprints</h4>
 <table class="list papers stack">
   {% for p in site.data.papers.preprints %}
-  <tr>
+  <tr id="{{ p.key }}">
+    <td class="c-key">[{{ p.key }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
   </tr>
   {% endfor %}
@@ -23,7 +25,8 @@ title: Papers
 <h4>Thesis</h4>
 <table class="list papers stack">
   {% for p in site.data.papers.thesis %}
-  <tr>
+  <tr id="{{ p.key }}">
+    <td class="c-key">[{{ p.key }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %} {{ p.ref }}</td>
   </tr>
   {% endfor %}
@@ -32,7 +35,8 @@ title: Papers
 <h4>Mathematics education</h4>
 <table class="list papers stack">
   {% for p in site.data.papers.education %}
-  <tr>
+  <tr id="{{ p.key }}">
+    <td class="c-key">[{{ p.key }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
   </tr>
   {% endfor %}
