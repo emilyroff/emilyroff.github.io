@@ -4,66 +4,81 @@
 #   title      paper title
 #   title_url  (optional) link on the title, e.g. the journal version
 #   ref        second line; HTML allowed (use single quotes inside it)
+#   key        citation label, e.g. HR24 (authors' initials + year, amsalpha style).
+#              Keep it fixed once chosen: citations link to papers.html#KEY.
 
 preprints:
   - authors: "Benjamin, Jiang, Veenvliet, Roff and Harrington"
     title: "Diversity in transcriptomics without cell types."
+    key: "BJV+26"
     ref: "<a href='https://www.biorxiv.org/content/10.64898/2026.07.13.735796v1.full'> bioRxiv doi: 10.64898/2026.07.13.735796</a>, 2026"
 
   - authors: "Roff and Willerton"
     title: "The microscopic weighting on a metric space."
+    key: "RW26"
     ref: "<a href='https://arxiv.org/abs/2607.05349'>arXiv:2607.05349</a>, 2026"
 
   - authors: "Livernet, Roff and Whitehouse"
     title: "Homotopy theories via the magnitude-path spectral sequence."
+    key: "LRW26"
     ref: "<a href='https://arxiv.org/abs/2606.09747'>arXiv:2606.09747</a>, 2026"
 
   - authors: "Motamed, Otter and Roff"
     title: "Coalgebraic analysis of social systems."
+    key: "MOR26"
     ref: "<a href='https://arxiv.org/abs/2602.23211'>arXiv:2602.23211</a>, 2026"
 
 publications:
   - authors: "Hepworth and Roff"
     title: "Bigraded path homology and the magnitude-path spectral sequence."
+    key: "HR24"
     ref: "To appear in <b>Algebraic and Geometric Topology</b>. Also at <a href='https://arxiv.org/abs/2404.06689'>arXiv:2404.06689</a>."
 
   - authors: "Katsumasa, Roff and Yoshinaga"
     title: "Is magnitude &lsquo;generically continuous&rsquo; for finite metric spaces?"
+    key: "KRY26"
     title_url: "https://discreteanalysisjournal.com/article/177625-is-magnitude-generically-continuous-for-finite-metric-spaces"
     ref: "<b>Discrete Analysis</b> 26:10, 22pp, 2026. Also at <a href='https://arxiv.org/abs/2501.08745'>arXiv:2501.08745</a>."
 
   - authors: "Roff and Yoshinaga"
     title: "The small-scale limit of magnitude and the one-point property."
+    key: "RY25"
     title_url: "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.70064"
     ref: "<b>Bulletin of the London Mathematical Society</b> 57(6):1841&ndash;1855, 2025. Also at <a href='https://arxiv.org/abs/2312.14497'>arXiv:2312.14497</a>."
 
   - authors: "Hepworth and Roff"
     title: "The reachability homology of a directed graph."
+    key: "HR25"
     title_url: "https://academic.oup.com/imrn/article/2025/3/rnae280/7978245"
     ref: "<b>International Mathematics Research Notices (IMRN)</b> 2025(3):1&ndash;18, 2025. Also at <a href='https://arxiv.org/abs/2312.01378'>arXiv:2312.01378</a>."
 
   - authors: "Roff"
     title: "Iterated magnitude homology."
+    key: "Rof25"
     title_url: "https://www.sciencedirect.com/science/article/pii/S0001870825001082"
     ref: "<b>Advances in Mathematics</b> 468(2025):110210, 2025. Also at <a href='https://arxiv.org/abs/2309.00577'>arXiv:2309.00577</a>."
 
   - authors: "Roff"
     title: "Magnitude, homology, and the Whitney twist."
+    key: "Rof24"
     title_url: "https://dx.doi.org/10.4310/HHA.2024.v26.n1.a7"
     ref: "<b>Homology, Homotopy and Applications</b> 26(1):105&ndash;130, 2024. Also at <a href='https://arxiv.org/abs/2211.02520'>arXiv:2211.02520</a>."
 
   - authors: "Leinster and Roff"
     title: "The maximum entropy of a metric space."
+    key: "LR21"
     title_url: "https://academic.oup.com/qjmath/article/72/4/1271/6141851"
     ref: "<b>The Quarterly Journal of Mathematics</b> 72(4):1271&ndash;1309, 2021. Also at <a href='https://arxiv.org/abs/1908.11184'>arXiv:1908.11184</a>."
 
 thesis:
   - authors: "Roff"
     title: "The size and shape of things: magnitude, diversity, homology."
+    key: "Rof22"
     title_url: "https://era.ed.ac.uk/handle/1842/39543"
     ref: "PhD thesis, University of Edinburgh, 2022"
 
 education:
   - authors: "Kinnear, Iannone and Roff"
     title: "Course choices in undergraduate mathematics: a situated expectancy&ndash;value analysis."
+    key: "KIR26"
     ref: "Preprint available upon request, 2026"
